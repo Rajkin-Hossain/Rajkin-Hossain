@@ -65,6 +65,10 @@ My engineering interests sit at the intersection of **C#, .NET, domain-driven de
 
 > I keep this space focused on selected work. For the complete list, visit my [repositories](https://github.com/Rajkin-Hossain?tab=repositories).
 
+## 🌐 Find Me Online
+
+- **X / Twitter:** [@HossainRajkin](https://x.com/HossainRajkin)
+
 ## 📚 Continuous Learning
 
 - Distributed systems and microservices architecture
