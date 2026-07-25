@@ -8,13 +8,13 @@ My engineering interests sit at the intersection of **C#, .NET, domain-driven de
 
 <p>
   <a href="mailto:rajkin.hossain@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
   <a href="https://www.linkedin.com/in/rajkin-hossain-1b6b3575">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://x.com/HossainRajkin">
-    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter">
+    <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter">
   </a>
 </p>
 
@@ -66,10 +66,20 @@ My engineering interests sit at the intersection of **C#, .NET, domain-driven de
 - Migrated and stabilized a backend platform from **.NET Framework 4.7 to .NET 8**
 - Architected SignalR and Redis communication supporting **40 concurrent production servers**
 
+## 🧪 Products
+
+### [PTE Practice](https://ptepractice.org)
+
+An online PTE Academic preparation platform designed to help learners practice, prepare, and improve their performance.
+
+- [Visit ptepractice.org](https://ptepractice.org)
+- [View on Product Hunt](https://www.producthunt.com/products/pte-practice?launch=pte-practice)
+
 ## 🚀 Selected Projects
 
 | Project | Description |
 | --- | --- |
+| [JobSite](https://github.com/Rajkin-Hossain/JobSite) | A job-focused application project exploring practical product workflows and full-stack delivery. |
 | [ERP](https://github.com/Rajkin-Hossain/ERP) | Business application work focused on enterprise workflows and domain logic. |
 | [Banking-Domain-Service](https://github.com/Rajkin-Hossain/Banking-Domain-Service) | A domain-oriented service project exploring banking concepts and service boundaries. |
 | [UserManagement-CleanArchitecture](https://github.com/Rajkin-Hossain/UserManagement-CleanArchitecture) | User-management implementation organized around Clean Architecture principles. |
