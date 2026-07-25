@@ -1,29 +1,22 @@
 # Hi, I'm Rajkin Hossain 👋
 
-### Senior Software Engineer · .NET & Backend Systems
+### Software Engineer · .NET · Cloud · Distributed Systems
 
-I’m a Senior Software Engineer at **IQVIA**, based in Dhaka, Bangladesh. I design and build maintainable software systems with a focus on backend engineering, clean architecture, domain-driven design, and practical delivery.
+I’m a Software Engineer with **9+ years of experience** building distributed SaaS and healthcare platforms. I currently work at **IQVIA**, where I focus on scalable backend systems, cloud-native solutions, performance optimization, and reliable software delivery.
 
-I enjoy turning complex business requirements into reliable APIs, well-structured services, and software that teams can evolve confidently.
-
-<p>
-  <a href="https://www.linkedin.com/in/rajkin-hossain-1b6b3575">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:rajkin.hossain@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
+My engineering interests sit at the intersection of **C#, .NET, domain-driven design, microservices, cloud infrastructure, and system architecture**.
 
 ---
 
 ## 🧭 What I Work On
 
-- Building backend services and business applications with **C# and .NET**
-- Designing systems using **Clean Architecture**, SOLID, and maintainable domain boundaries
-- Developing APIs, authentication flows, and user-management solutions
-- Applying data structures, algorithms, and system-design principles to real products
-- Learning continuously through hands-on projects, technical practice, and experimentation
+- Building distributed SaaS and healthcare platforms with **C# and .NET**
+- Designing domain boundaries using **Domain-Driven Design (DDD)** and **CQRS**
+- Architecting resilient **microservices** and scalable multi-tenant systems
+- Designing and operating **AWS infrastructure** using services such as Lambda, S3, and EC2
+- Working across Azure cloud services, background processing, caching, messaging, and observability
+- Improving system performance, reliability, and maintainability through practical engineering
+- Leading technical initiatives and helping teams deliver production-ready software
 
 ## 🛠️ Technology Focus
 
@@ -31,19 +24,35 @@ I enjoy turning complex business requirements into reliable APIs, well-structure
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+### Cloud, Data & Platform
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
 ### Engineering Practices
 
 ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-20232A?style=flat-square)
-![REST APIs](https://img.shields.io/badge/REST_APIs-0F6CBD?style=flat-square)
 ![Domain Driven Design](https://img.shields.io/badge/Domain--Driven_Design-2E7D32?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Microservices Architecture](https://img.shields.io/badge/Microservices_Architecture-0F6CBD?style=flat-square)
+![CQRS](https://img.shields.io/badge/CQRS-6A1B9A?style=flat-square)
+![Cloud Native](https://img.shields.io/badge/Cloud--Native-00897B?style=flat-square)
 
 ---
+
+## 📈 Selected Impact
+
+- Reduced Azure Bot service latency by **40-60%** through concurrency, connection pooling, and middleware optimization
+- Improved service throughput by **50-70%** in a high-concurrency environment
+- Reduced large-dataset synchronization time from **5 minutes to under 30 seconds** using hybrid caching
+- Migrated and stabilized a backend platform from **.NET Framework 4.7 to .NET 8**
+- Architected SignalR and Redis communication supporting **40 concurrent production servers**
 
 ## 🚀 Selected Projects
 
@@ -52,26 +61,17 @@ I enjoy turning complex business requirements into reliable APIs, well-structure
 | [ERP](https://github.com/Rajkin-Hossain/ERP) | Business application work focused on enterprise workflows and domain logic. |
 | [Banking-Domain-Service](https://github.com/Rajkin-Hossain/Banking-Domain-Service) | A domain-oriented service project exploring banking concepts and service boundaries. |
 | [UserManagement-CleanArchitecture](https://github.com/Rajkin-Hossain/UserManagement-CleanArchitecture) | User-management implementation organized around Clean Architecture principles. |
-| [Wisdom-Pet-Medicine](https://github.com/Rajkin-Hossain/Wisdom-Pet-Medicine) | A full application project demonstrating practical product development. |
 | [EShop](https://github.com/Rajkin-Hossain/EShop) | E-commerce application work covering common commerce workflows. |
-| [LocalServer](https://github.com/Rajkin-Hossain/LocalServer) | A C# project exploring local server functionality and application infrastructure. |
 
 > I keep this space focused on selected work. For the complete list, visit my [repositories](https://github.com/Rajkin-Hossain?tab=repositories).
 
 ## 📚 Continuous Learning
 
-- Algorithms and data structures
-- System design and distributed systems
-- Software architecture and design patterns
-- API design and backend reliability
-- Professional communication and technical growth
-
-## 🤝 Let’s Connect
-
-I’m always happy to connect with engineers, technology leaders, and people building useful software.
-
-- **LinkedIn:** [rajkin-hossain-1b6b3575](https://www.linkedin.com/in/rajkin-hossain-1b6b3575)
-- **Email:** [rajkin.hossain@gmail.com](mailto:rajkin.hossain@gmail.com)
+- Distributed systems and microservices architecture
+- Domain-driven design, CQRS, and clean architecture
+- Cloud infrastructure and cloud-native application design
+- Performance engineering and backend reliability
+- GenAI, LLM applications, and developer productivity
 
 ---
 
