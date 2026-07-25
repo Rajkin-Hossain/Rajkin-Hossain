@@ -87,17 +87,6 @@ An online PTE Academic preparation platform designed to help learners practice, 
 
 > I keep this space focused on selected work. For the complete list, visit my [repositories](https://github.com/Rajkin-Hossain?tab=repositories).
 
-## 🌐 Find Me Online
-
-- **X / Twitter:** [@HossainRajkin](https://x.com/HossainRajkin)
-
-## 🤝 Connect
-
-- **Email:** [rajkin.hossain@gmail.com](mailto:rajkin.hossain@gmail.com)
-- **LinkedIn:** [Rajkin Hossain](https://www.linkedin.com/in/rajkin-hossain-1b6b3575)
-- **X / Twitter:** [@HossainRajkin](https://x.com/HossainRajkin)
-
----
 
 ## 📚 Continuous Learning
 
