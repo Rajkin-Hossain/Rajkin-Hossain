@@ -6,6 +6,18 @@ I’m a Software Engineer with **9+ years of experience** building distributed S
 
 My engineering interests sit at the intersection of **C#, .NET, domain-driven design, microservices, cloud infrastructure, and system architecture**.
 
+<p>
+  <a href="mailto:rajkin.hossain@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://www.linkedin.com/in/rajkin-hossain-1b6b3575">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://x.com/HossainRajkin">
+    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter">
+  </a>
+</p>
+
 ---
 
 ## 🧭 What I Work On
@@ -68,6 +80,14 @@ My engineering interests sit at the intersection of **C#, .NET, domain-driven de
 ## 🌐 Find Me Online
 
 - **X / Twitter:** [@HossainRajkin](https://x.com/HossainRajkin)
+
+## 🤝 Connect
+
+- **Email:** [rajkin.hossain@gmail.com](mailto:rajkin.hossain@gmail.com)
+- **LinkedIn:** [Rajkin Hossain](https://www.linkedin.com/in/rajkin-hossain-1b6b3575)
+- **X / Twitter:** [@HossainRajkin](https://x.com/HossainRajkin)
+
+---
 
 ## 📚 Continuous Learning
 
